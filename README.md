@@ -9,6 +9,7 @@ library to execute a set of heuristic algorithms for global-minima search
 
 - [Instalation](#instalation)
 - [Running](#running)
+- [Paper](#paper)
 
 ## Instalation
 
@@ -74,3 +75,13 @@ Additional optional flags are present in the [Manual](manual.pdf)
 
 The GET-PHAAST's GUI, a tool to manage structures as well as genetic algorithm
 results, can be accessed through the `phaast-gui` command. 
+
+## Paper
+
+All benchmarks executed in the paper can be reproduced with the commands below
+
+- Benzene dication: ```phaast -pop 500 --charge 2 C6H6```
+- Phosphorine dication: ```phaast -pop 500 --charge 2 C5H5P1```
+- Chlorobenzene dication: ```phaast -pop 500 --charge 2 C6H5Cl1```
+- Naphthalene dication: ```phaast -pop 500 --charge 2 C10H8```
+- Phenanthridine dication: ```phaast -pop 500 --charge 2 C13H9N1```
