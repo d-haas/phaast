@@ -30,13 +30,6 @@ def main():
         help = "The structure composition (example = C6H6)",
     )
 
-    """
-    arg_parser.add_argument(
-        "output_prefix",
-        help = "Prefix of the output files (a prefix of \"OUTPUT\" will result in files named OUTPUT0, OUTPUT1, ...)",
-    )
-    """
-
     arg_parser.add_argument(
         "--return-number",
         type = int,
