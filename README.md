@@ -10,6 +10,7 @@ library to execute a set of heuristic algorithms for global-minima search
 - [Instalation](#instalation)
 - [Running](#running)
 - [Paper](#paper)
+- [Manual](manual.pdf)
 
 ## Instalation
 
