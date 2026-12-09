@@ -76,6 +76,25 @@ Additional optional flags are present in the [Manual](manual.pdf)
 
 The GET-PHAAST's GUI, a tool to manage structures as well as genetic algorithm
 results, can be accessed through the `phaast-gui` command. 
+Once opened, the user can open files through the `Files` selector on the upper
+right menu and select `Open Genetic Algorithm` to open a GET-PHAAST output json
+file.
+
+![Figure 1](assets/gui_options.png)
+
+Inside the genetic algorithm visualizer the user can select which generation
+(red box) and individual (green box) it wants to visualize, as well as the
+ancestor or children from where the individual came (orange box), additionally
+the individuals that were born after the selected one can be seen through a
+descendant selector (yellow box).
+
+![Figure 2](assets/gui_genetic_boxes.png)
+
+Clicking on the `E` icon (purple box) in the genetic visualizer takes the user
+to the energy history window, where the evolution of the minimum energies can be
+seen across generations.
+
+![Figure 3](assets/gui_energies.png)
 
 ## Paper
 

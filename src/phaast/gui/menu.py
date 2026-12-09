@@ -30,10 +30,13 @@ class MenuBar(tk.Menu):
         self.file = tk.Menu(self, tearoff=0)
         self.add_cascade(label="Files", menu=self.file)
 
+        """
+        Removed until february
         self.file.add_command(
             label = "New Genetic Algorithm",
             command = self.new_genetic,
         )
+        """
         self.file.add_command(
             label = "Open Genetic Algorithm",
             command = self.open_genetic,
