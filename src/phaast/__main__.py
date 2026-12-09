@@ -16,11 +16,12 @@ from phaast.surface_explorator.genetic.migration.filter_list import FilterList, 
 from phaast.surface_explorator.genetic import Genetic
 
 def main():
-    print("Test version 2026.08.17a")
+    #print("Test version 2026.08.17a")
+    print(f"GET-PHAAST version {version}")
     arg_parser = argparse.ArgumentParser(
         prog=f"GET-PHAAST ({version})",
         description="A heuristic-algorithm-driven software made for global minima search",
-        epilog="Thanks for choosing Phaast",
+        epilog="Thanks for choosing GET-PHAAST",
         formatter_class = argparse.RawTextHelpFormatter,
     )
 
