@@ -83,6 +83,6 @@ All benchmarks executed in the paper can be reproduced with the commands below
 
 - Benzene dication: ```phaast -pop 500 --charge 2 C6H6```
 - Phosphorine dication: ```phaast -pop 500 --charge 2 C5H5P1```
-- Chlorobenzene dication: ```phaast -pop 500 --charge 2 C6H5Cl1```
+- Chlorobenzene dication: ```phaast -pop 500 --charge 2 --xtb-gfn 1 C6H5Cl1```
 - Naphthalene dication: ```phaast -pop 500 --charge 2 C10H8```
 - Phenanthridine dication: ```phaast -pop 500 --charge 2 C13H9N1```
